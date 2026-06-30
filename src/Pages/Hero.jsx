@@ -75,7 +75,7 @@ export default function Hero() {
           I'm <span className="text-sky-500">Boopathi</span>,
           <br className="hidden sm:block" />
           <span className="sm:ml-2">
-            a <span className="text-sky-500">Full Stack Developer</span>
+             <span className="text-sky-500">Full Stack Developer</span>
           </span>
           <br />
           building modern, secure and scalable web applications.
