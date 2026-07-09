@@ -37,120 +37,118 @@ export default function Hero() {
       whileInView={{ opacity: 1 }}
       viewport={{ once: true, amount: 0.2 }}
       transition={{ duration: 0.6 }}
-      className="relative min-h-screen bg-[#0B1220] flex items-center justify-center overflow-hidden  sm:py-24 lg:py-0"
+      className="relative flex min-h-screen items-center justify-center overflow-hidden sm:py-24 lg:py-0"
     >
       <motion.div
         variants={container}
         initial="hidden"
         whileInView="show"
         viewport={{ once: true, amount: 0.2 }}
-        className="w-full max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-12 xl:px-16 text-center"
+        className="mx-auto w-full max-w-7xl px-5 text-center sm:px-8 md:px-10 lg:px-12 xl:px-16"
       >
-        {/* Profile Image */}
         <motion.div
           variants={item}
-          className="flex justify-center mb-8 lg:mb-5"
+          className="mb-8 flex justify-center lg:mb-5"
         >
           <img
             src={img}
             alt="Boopathi"
-            className="w-28 h-28 sm:w-32 sm:h-32 md:w-36 md:h-36 lg:w-40 lg:h-40 xl:w-44 xl:h-44 rounded-full border-4 border-sky-500 object-cover "
+            className="h-28 w-28 rounded-full border-4 border-sky-500/80 object-cover shadow-[0_20px_80px_rgba(14,165,233,0.24)] sm:h-32 sm:w-32 md:h-36 md:w-36 lg:h-40 lg:w-40 xl:h-44 xl:w-44"
           />
         </motion.div>
 
-        {/* Badge */}
         <motion.div
           variants={item}
-          className="inline-flex items-center gap-2 bg-slate-800 px-4 sm:px-5 py-2 rounded-full text-xs sm:text-sm md:text-base text-sky-400 font-medium mb-8 lg:mb-10"
+          className="mb-8 inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.05] px-4 py-2 text-xs font-medium text-sky-300 shadow-[0_20px_80px_rgba(8,15,35,0.35)] backdrop-blur-xl sm:px-5 sm:text-sm md:text-base lg:mb-10"
         >
-          <span className="w-3 h-3 rounded-full bg-sky-400 animate-pulse"></span>
+          <span className="h-3 w-3 rounded-full bg-sky-400 animate-pulse"></span>
           Available for new projects
         </motion.div>
 
-        {/* Heading */}
         <motion.h1
           variants={item}
-          className="font-bold text-white leading-tight text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl"
+          className="text-3xl font-bold leading-tight text-white sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl"
         >
-          I'm <span className="text-sky-500">Boopathi</span>,
+          I'm <span className="text-sky-400">Boopathi</span>,
           <br className="hidden sm:block" />
           <span className="sm:ml-2">
-             <span className="text-sky-500">Full Stack Developer</span>
+            <span className="text-sky-400">Full Stack Developer</span>
           </span>
           <br />
           building modern, secure and scalable web applications.
         </motion.h1>
 
-        {/* Paragraph */}
         <motion.p
           variants={item}
-          className="mt-6 sm:mt-8 text-gray-400 max-w-4xl mx-auto leading-7 sm:leading-8 text-base sm:text-lg md:text-xl"
+          className="mx-auto mt-6 max-w-4xl text-base leading-7 text-slate-300 sm:mt-8 sm:text-lg sm:leading-8 md:text-xl"
         >
           Passionate about developing responsive websites, scalable web
           applications, and user-friendly digital experiences using React,
           FastAPI, PostgreSQL, and Tailwind CSS.
         </motion.p>
 
-        {/* Buttons */}
         <motion.div
           variants={item}
-          className="mt-10 sm:mt-12 flex flex-col sm:flex-row justify-center items-center gap-4 sm:gap-6"
+          className="mt-10 flex flex-col items-center justify-center gap-4 sm:mt-12 sm:flex-row sm:gap-6"
         >
-          <button className="w-full sm:w-auto px-8 lg:px-10 py-3 rounded-full bg-gradient-to-r from-sky-400 to-blue-500 text-white text-base md:text-lg font-semibold shadow-[0_0_25px_rgba(56,189,248,.45)] hover:scale-105 transition duration-300">
-            Hire Me
-          </button>
-
-          <button className="group w-full sm:w-auto px-8 lg:px-10 py-3 rounded-full border border-slate-700 text-white text-base md:text-lg font-semibold hover:bg-slate-800 hover:border-sky-400 hover:text-sky-400 transition duration-300">
-            View Projects
-            <span className="inline-block ml-2 group-hover:translate-x-2 transition-transform duration-300">
-              →
-            </span>
-          </button>
-        </motion.div>
-
-        {/* Social Icons */}
-        <motion.div
-          variants={item}
-          className="flex flex-wrap justify-center items-center gap-4 sm:gap-6 mt-10 lg:mt-12"
-        >
-          {/* LinkedIn */}
           <a
-            href="https://www.linkedin.com/in/boopathipythondev"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="group w-11 h-11 sm:w-12 sm:h-12 lg:w-14 lg:h-14 rounded-full bg-slate-800 border border-slate-700 flex items-center justify-center text-xl sm:text-2xl text-white hover:bg-sky-500 hover:border-sky-500 hover:scale-110 transition duration-300 shadow-lg"
+            href="#contact"
+            className="w-full rounded-full bg-gradient-to-r from-sky-400 to-blue-500 px-8 py-3 text-center text-base font-semibold text-white shadow-[0_0_25px_rgba(56,189,248,.45)] transition duration-300 hover:scale-105 sm:w-auto md:text-lg lg:px-10"
           >
-            <FaLinkedinIn className="group-hover:-translate-y-1 transition duration-300" />
+            Hire Me
           </a>
 
-          {/* GitHub */}
           <a
             href="https://github.com/Boopathi-Backend-Dev"
             target="_blank"
             rel="noopener noreferrer"
-            className="group w-11 h-11 sm:w-12 sm:h-12 lg:w-14 lg:h-14 rounded-full bg-slate-800 border border-slate-700 flex items-center justify-center text-xl sm:text-2xl text-white hover:bg-sky-500 hover:border-sky-500 hover:scale-110 transition duration-300 shadow-lg"
+            className="group w-full rounded-full border border-white/10 bg-white/[0.03] px-8 py-3 text-center text-base font-semibold text-white backdrop-blur-xl transition duration-300 hover:border-sky-400 hover:bg-white/[0.06] hover:text-sky-300 sm:w-auto md:text-lg lg:px-10"
           >
-            <FaGithub className="group-hover:-translate-y-1 transition duration-300" />
+            View Projects
+            <span className="ml-2 inline-block transition-transform duration-300 group-hover:translate-x-2">
+              -&gt;
+            </span>
+          </a>
+        </motion.div>
+
+        <motion.div
+          variants={item}
+          className="mt-10 flex flex-wrap items-center justify-center gap-4 sm:gap-6 lg:mt-12"
+        >
+          <a
+            href="https://www.linkedin.com/in/boopathipythondev"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group flex h-11 w-11 items-center justify-center rounded-full border border-white/10 bg-white/[0.04] text-xl text-white shadow-lg backdrop-blur-xl transition duration-300 hover:scale-110 hover:border-sky-500 hover:bg-sky-500 sm:h-12 sm:w-12 sm:text-2xl lg:h-14 lg:w-14"
+          >
+            <FaLinkedinIn className="transition duration-300 group-hover:-translate-y-1" />
           </a>
 
-          {/* WhatsApp */}
+          <a
+            href="https://github.com/Boopathi-Backend-Dev"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group flex h-11 w-11 items-center justify-center rounded-full border border-white/10 bg-white/[0.04] text-xl text-white shadow-lg backdrop-blur-xl transition duration-300 hover:scale-110 hover:border-sky-500 hover:bg-sky-500 sm:h-12 sm:w-12 sm:text-2xl lg:h-14 lg:w-14"
+          >
+            <FaGithub className="transition duration-300 group-hover:-translate-y-1" />
+          </a>
+
           <a
             href="https://wa.me/916380854832"
             target="_blank"
             rel="noopener noreferrer"
-            className="group w-11 h-11 sm:w-12 sm:h-12 lg:w-14 lg:h-14 rounded-full bg-slate-800 border border-slate-700 flex items-center justify-center text-xl sm:text-2xl text-white hover:bg-green-500 hover:border-green-500 hover:scale-110 transition duration-300 shadow-lg"
+            className="group flex h-11 w-11 items-center justify-center rounded-full border border-white/10 bg-white/[0.04] text-xl text-white shadow-lg backdrop-blur-xl transition duration-300 hover:scale-110 hover:border-green-500 hover:bg-green-500 sm:h-12 sm:w-12 sm:text-2xl lg:h-14 lg:w-14"
           >
-            <FaWhatsapp className="group-hover:-translate-y-1 transition duration-300" />
+            <FaWhatsapp className="transition duration-300 group-hover:-translate-y-1" />
           </a>
 
-          {/* Telegram */}
           <a
             href="https://t.me/916380854832"
             target="_blank"
             rel="noopener noreferrer"
-            className="group w-11 h-11 sm:w-12 sm:h-12 lg:w-14 lg:h-14 rounded-full bg-slate-800 border border-slate-700 flex items-center justify-center text-xl sm:text-2xl text-white hover:bg-purple-500 hover:border-purple-500 hover:scale-110 transition duration-300 shadow-lg"
+            className="group flex h-11 w-11 items-center justify-center rounded-full border border-white/10 bg-white/[0.04] text-xl text-white shadow-lg backdrop-blur-xl transition duration-300 hover:scale-110 hover:border-violet-500 hover:bg-violet-500 sm:h-12 sm:w-12 sm:text-2xl lg:h-14 lg:w-14"
           >
-            <BiLogoTelegram className="group-hover:-translate-y-1 transition duration-300" />
+            <BiLogoTelegram className="transition duration-300 group-hover:-translate-y-1" />
           </a>
         </motion.div>
       </motion.div>
